@@ -1,0 +1,70 @@
+[23:14:52] mosu: s-a logat
+[23:14:55] mosu: a iesit din cont
+[23:15:23] spiridus1: s-a logat
+[23:15:41] spiridus1: a fabricat cadouri
+[23:15:52] spiridus1: a fabricat cadouri
+[23:15:55] spiridus1: a iesit din cont
+[23:26:24] spiridus2: s-a logat
+[23:26:41] spiridus2: a fabricat cadouri
+[23:26:51] spiridus2: a fabricat cadouri
+[23:26:54] spiridus2: a iesit din cont
+[23:40:45] spiridus3: s-a logat
+[23:40:48] spiridus3: a iesit din cont
+[0:2:8] mosu: s-a logat
+[0:3:8] mosu: a adaugat un copil in lista
+[0:3:12] mosu: a iesit din cont
+[0:29:6] mosu: s-a logat
+[0:29:34] mosu: a adaugat un copil in lista
+[0:30:7] mosu: a adaugat un copil in lista
+[0:30:14] mosu: a iesit din cont
+[0:32:50] mosu: s-a logat
+[0:34:2] mosu: a adaugat un copil in lista
+[0:34:11] mosu: a iesit din cont
+[0:38:11] mosu: s-a logat
+[0:39:23] mosu: a adaugat un copil in lista
+[0:39:27] mosu: a iesit din cont
+[0:58:34] mosu: s-a logat
+[0:58:56] mosu: a adaugat un copil in lista
+[0:58:59] mosu: a iesit din cont
+[11:49:54] mosu: s-a logat
+[11:50:36] mosu: a adaugat un copil in lista
+[11:51:14] mosu: a adaugat un copil in lista
+[11:51:23] mosu: a iesit din cont
+[12:12:7] spiridus1: s-a logat
+[12:12:39] spiridus1: a fabricat cadouri
+[12:12:49] spiridus1: a fabricat cadouri
+[12:12:54] spiridus1: a iesit din cont
+[12:13:6] spiridus2: s-a logat
+[12:13:17] spiridus2: a fabricat cadouri
+[12:13:24] spiridus2: a iesit din cont
+[12:13:54] mosu: s-a logat
+[12:14:40] mosu: a adaugat un copil in lista
+[12:15:37] mosu: a adaugat un copil in lista
+[12:15:43] mosu: a iesit din cont
+[12:17:49] mosu: s-a logat
+[12:19:55] mosu: a adaugat un copil in lista
+[12:20:30] mosu: a iesit din cont
+[12:26:40] mosu: s-a logat
+[12:26:59] mosu: a adaugat un copil in lista
+[12:27:27] mosu: a adaugat un copil in lista
+[12:27:29] mosu: a iesit din cont
+[12:28:15] mosu: s-a logat
+[12:28:48] mosu: a adaugat un copil in lista
+[12:29:1] mosu: a iesit din cont
+[12:31:55] mosu: s-a logat
+[12:32:11] mosu: a adaugat un copil in lista
+[12:32:15] mosu: a iesit din cont
+[12:34:17] mosu: s-a logat
+[12:34:49] mosu: a adaugat un copil in lista
+[12:34:53] mosu: a iesit din cont
+[12:36:24] mosu: s-a logat
+[12:36:50] mosu: a adaugat un copil in lista
+[12:36:55] mosu: a iesit din cont
+[12:39:17] mosu: s-a logat
+[12:39:55] mosu: a adaugat un copil in lista
+[12:39:57] mosu: a iesit din cont
+[12:44:21] spiridus2: s-a logat
+[12:44:28] spiridus2: a fabricat cadouri
+[12:44:38] spiridus2: a fabricat cadouri
+[12:44:46] spiridus2: a iesit din cont
+[12:54:33] spiridus3: s-a logat

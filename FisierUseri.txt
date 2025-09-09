@@ -1,0 +1,4 @@
+mosu 1000
+spiridus1 1011
+spiridus2 1012
+spiridus3 1013

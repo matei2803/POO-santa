@@ -1,0 +1,7 @@
+Nume: ralu
+Data: 25/11
+Dorite: dw 5  masina 6  papusa 6  tren 5  
+Primite: masina 5  papusa 3  tren 1  
+Cuminte:da
+Adresa:da
+

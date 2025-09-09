@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Conturi">
+      <UniqueIdentifier>{9e5738e6-2bbc-4f91-9176-3326a24386c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Cadouri">
+      <UniqueIdentifier>{779c33c5-8acf-4148-bb53-17348a811f86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Conturi">
+      <UniqueIdentifier>{d8111194-c921-410c-9467-6e724cab5ce0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Cadouri">
+      <UniqueIdentifier>{d14c4666-62cd-4abc-b4f1-9ff2c4158944}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="santa.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ICreatorLista.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Lista.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CUtilizator.cpp">
+      <Filter>Source Files\Conturi</Filter>
+    </ClCompile>
+    <ClCompile Include="ISpiridus.cpp">
+      <Filter>Source Files\Conturi</Filter>
+    </ClCompile>
+    <ClCompile Include="Mosul.cpp">
+      <Filter>Source Files\Conturi</Filter>
+    </ClCompile>
+    <ClCompile Include="Spiridus1.cpp">
+      <Filter>Source Files\Conturi</Filter>
+    </ClCompile>
+    <ClCompile Include="Spiridus2.cpp">
+      <Filter>Source Files\Conturi</Filter>
+    </ClCompile>
+    <ClCompile Include="Spiridus3.cpp">
+      <Filter>Source Files\Conturi</Filter>
+    </ClCompile>
+    <ClCompile Include="Cadouri.cpp">
+      <Filter>Source Files\Cadouri</Filter>
+    </ClCompile>
+    <ClCompile Include="AtributeComune.cpp">
+      <Filter>Source Files\Cadouri</Filter>
+    </ClCompile>
+    <ClCompile Include="AtributeSpecifice.cpp">
+      <Filter>Source Files\Cadouri</Filter>
+    </ClCompile>
+    <ClCompile Include="Minge.cpp">
+      <Filter>Source Files\Cadouri</Filter>
+    </ClCompile>
+    <ClCompile Include="Papusa.cpp">
+      <Filter>Source Files\Cadouri</Filter>
+    </ClCompile>
+    <ClCompile Include="Masina.cpp">
+      <Filter>Source Files\Cadouri</Filter>
+    </ClCompile>
+    <ClCompile Include="Tren.cpp">
+      <Filter>Source Files\Cadouri</Filter>
+    </ClCompile>
+    <ClCompile Include="Logger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Exceptii.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ICreatorLista.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Lista.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CUtilizator.h">
+      <Filter>Header Files\Conturi</Filter>
+    </ClInclude>
+    <ClInclude Include="Mosul.h">
+      <Filter>Header Files\Conturi</Filter>
+    </ClInclude>
+    <ClInclude Include="ISpiridus.h">
+      <Filter>Header Files\Conturi</Filter>
+    </ClInclude>
+    <ClInclude Include="Spiridus1.h">
+      <Filter>Header Files\Conturi</Filter>
+    </ClInclude>
+    <ClInclude Include="Spiridus2.h">
+      <Filter>Header Files\Conturi</Filter>
+    </ClInclude>
+    <ClInclude Include="Spiridus3.h">
+      <Filter>Header Files\Conturi</Filter>
+    </ClInclude>
+    <ClInclude Include="Cadouri.h">
+      <Filter>Header Files\Cadouri</Filter>
+    </ClInclude>
+    <ClInclude Include="AtributeComune.h">
+      <Filter>Header Files\Cadouri</Filter>
+    </ClInclude>
+    <ClInclude Include="AtributeSpecifice.h">
+      <Filter>Header Files\Cadouri</Filter>
+    </ClInclude>
+    <ClInclude Include="Minge.h">
+      <Filter>Header Files\Cadouri</Filter>
+    </ClInclude>
+    <ClInclude Include="Papusa.h">
+      <Filter>Header Files\Cadouri</Filter>
+    </ClInclude>
+    <ClInclude Include="Masina.h">
+      <Filter>Header Files\Cadouri</Filter>
+    </ClInclude>
+    <ClInclude Include="Tren.h">
+      <Filter>Header Files\Cadouri</Filter>
+    </ClInclude>
+    <ClInclude Include="Logger.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Exceptii.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="FisierUseri.txt">
+      <Filter>Source Files\Conturi</Filter>
+    </Text>
+    <Text Include="CadouriCreate.txt">
+      <Filter>Source Files</Filter>
+    </Text>
+    <Text Include="Fisier_jurnal.txt">
+      <Filter>Source Files\Conturi</Filter>
+    </Text>
+    <Text Include="SaculMosului.txt">
+      <Filter>Source Files\Conturi</Filter>
+    </Text>
+    <Text Include="ListaCopii.txt">
+      <Filter>Source Files</Filter>
+    </Text>
+  </ItemGroup>
+</Project>

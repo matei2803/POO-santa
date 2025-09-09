@@ -1,0 +1,4 @@
+masina 11
+minge 13
+papusa 12
+tren 0
